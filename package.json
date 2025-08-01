@@ -1,0 +1,39 @@
+{
+    "name": "puregreen",
+    "displayName": "Pure Green",
+    "description": "A soothing pure green theme for VSCode",
+    "version": "0.0.1",
+    "publisher": "0ekk",
+    "author": "Ekko Tu",
+    "license": "MIT",
+    "engines": {
+        "vscode": "^1.74.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "keywords": [
+        "theme",
+        "green",
+        "pure green",
+        "light theme",
+        "color theme"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/0ekk/vscode-puregreen-theme.git"
+    },
+    "bugs": {
+        "url": "https://github.com/0ekk/vscode-puregreen-theme/issues"
+    },
+    "homepage": "https://github.com/0ekk/vscode-puregreen-theme#readme",
+    "contributes": {
+        "themes": [
+            {
+                "label": "Pure Green",
+                "uiTheme": "vs",
+                "path": "./themes/puregreen.json"
+            }
+        ]
+    }
+}
